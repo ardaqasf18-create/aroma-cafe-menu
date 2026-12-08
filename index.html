@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#fdf8f6">
+  <meta name="description" content="AROMA ROASTERY & CAFE — taze kavrulmuş kahve, ev yapımı tatlılar ve keyifli bir mola. Menümüzü keşfedin, masanızı ayırtın.">
+  <title>AROMA ROASTERY &amp; CAFE | Günün En Keyifli Molası</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Ana menü">
+      <a class="brand" href="#anasayfa" aria-label="AROMA ROASTERY & CAFE ana sayfa">
+        <span class="brand-symbol" aria-hidden="true">A</span>
+        <span class="brand-name">AROMA <small>ROASTERY &amp; CAFE</small></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-label="Menüyü aç" aria-expanded="false" aria-controls="primary-navigation">
+        <span></span><span></span><span></span>
+      </button>
+      <div class="nav-links" id="primary-navigation">
+        <a href="#menu">Menü</a>
+        <a href="#hakkimizda">Hakkımızda</a>
+        <a href="#rezervasyon">Masa Rezervasyonu</a>
+        <a class="nav-cta" href="#rezervasyon">Masanı ayırt <span aria-hidden="true">↗</span></a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="anasayfa">
+      <div class="hero-shade"></div>
+      <div class="container hero-content reveal">
+        <p class="eyebrow"><span class="eyebrow-line"></span> HER FİNCANDA TAZE BİR HİKÂYE</p>
+        <h1>Günün en keyifli<br><em>molası.</em></h1>
+        <p class="hero-copy">Özenle kavrulmuş kahve, fırından yeni çıkmış lezzetler ve kendinize ayırdığınız güzel bir an.</p>
+        <div class="hero-actions">
+          <a class="button button-light" href="#menu">Menüyü incele <span aria-hidden="true">↓</span></a>
+          <a class="button button-glass" href="#rezervasyon">Masa ayırt <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="hero-signature"><span>GÜNÜN HER SAATİNE YAKIŞAN BİR LEZZET</span><i></i></div>
+      </div>
+      <a class="hero-scroll" href="#menu" aria-label="Menüye kaydır"><span></span></a>
+      <div class="hero-stamp" aria-hidden="true"><span>FRESHLY<br>ROASTED</span><b>✳</b><span>DAILY</span></div>
+    </section>
+
+    <section class="welcome section-pad" id="hakkimizda">
+      <div class="container welcome-grid reveal">
+        <p class="eyebrow eyebrow-dark"><span class="eyebrow-line"></span> KAHVEYE DUYDUĞUMUZ SEVGİ</p>
+        <h2>İyi kahve, güzel<br><em>anlar yaratır.</em></h2>
+        <p>Her çekirdeği kaynağından seçiyor, kendi kavurma atölyemizde küçük partiler hâlinde kavuruyoruz. Mevsiminde malzemeler ve samimi bir sofra ile gününüze lezzet katıyoruz.</p>
+      </div>
+    </section>
+
+    <section class="menu-section section-pad" id="menu">
+      <div class="container">
+        <div class="section-top reveal">
+          <div>
+            <p class="eyebrow eyebrow-dark"><span class="eyebrow-line"></span> TAZE KAVRULDU, SEVGİYLE HAZIRLANDI</p>
+            <h2>Menümüz</h2>
+          </div>
+          <p>Günün güzel bir anı için<br>kendinize bir şey seçin.</p>
+        </div>
+        <div class="menu-filters reveal" role="group" aria-label="Menü kategorileri">
+          <button class="filter-button is-active" type="button" data-category="Tümü" aria-pressed="true">Tümü</button>
+          <button class="filter-button" type="button" data-category="Sıcak Kahveler" aria-pressed="false">Sıcak kahveler</button>
+          <button class="filter-button" type="button" data-category="Soğuk İçecekler" aria-pressed="false">Soğuk içecekler</button>
+          <button class="filter-button" type="button" data-category="Tatlılar" aria-pressed="false">Tatlılar</button>
+          <button class="filter-button" type="button" data-category="Kahvaltı" aria-pressed="false">Kahvaltı</button>
+        </div>
+        <div class="menu-grid" id="menu-grid" aria-live="polite" aria-busy="false"></div>
+        <p class="menu-footnote">* Menü ve fiyatlar örnek amaçlıdır. Alerjen bilgisi için ekibimize danışabilirsiniz.</p>
+      </div>
+    </section>
+
+    <section class="features section-pad">
+      <div class="container">
+        <div class="section-top section-top-light reveal">
+          <div><p class="eyebrow"><span class="eyebrow-line"></span> HER ZİYARETTE BİR GÜZELLİK</p><h2>Burada iyi hisset.</h2></div>
+          <p>Bir fincan kahveden çok daha fazlası,<br>kendinize ait küçük bir dünya.</p>
+        </div>
+        <div class="feature-grid">
+          <article class="feature-card reveal">
+            <span class="feature-icon" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M7 12h18v13H7zM11 12V8h10v4M12 17h8M16 17v4"></path><path d="M10 28h12M16 25v3"></path></svg></span>
+            <h3>Ücretsiz Wi-Fi</h3><p>Kahveniz eşliğinde bağlantıda kalın.</p>
+          </article>
+          <article class="feature-card reveal">
+            <span class="feature-icon" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M5 25h22M8 25V14h16v11M12 14V9h8v5M12 19h8M16 19v6"></path><path d="M5 11h3M24 11h3"></path></svg></span>
+            <h3>Çalışma Alanı</h3><p>Üretmek ve odaklanmak için rahat köşeler.</p>
+          </article>
+          <article class="feature-card reveal">
+            <span class="feature-icon" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M16 27s-9-5.8-9-13a5 5 0 0 1 9-3 5 5 0 0 1 9 3c0 7.2-9 13-9 13Z"></path><path d="M16 8c0-2 1.5-3.5 3.5-4"></path></svg></span>
+            <h3>Taze Kavrulmuş</h3><p>Her gün kavrulan, özenle seçilmiş çekirdekler.</p>
+          </article>
+          <article class="feature-card reveal">
+            <span class="feature-icon" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M5 26h22M8 26V15h16v11M6 15h20l-3-7H9zM11 19h10"></path><path d="M16 8V5"></path></svg></span>
+            <h3>Açık Teras</h3><p>Şehrin içinde, açık havada keyifli bir mola.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="reservation section-pad" id="rezervasyon">
+      <div class="container reservation-layout">
+        <div class="reservation-copy reveal">
+          <p class="eyebrow eyebrow-dark"><span class="eyebrow-line"></span> GÜZEL BİR MASA SİZİ BEKLİYOR</p>
+          <h2>Bir kahveye,<br><em>bir sohbete.</em></h2>
+          <p>Kaç kişi geleceğinizi ve size uygun zamanı yazın. Talebinizi WhatsApp üzerinden bize gönderin; masanızı birlikte netleştirelim.</p>
+          <div class="reservation-note"><span>✳</span> Grup buluşmaları için de bize yazabilirsiniz.</div>
+          <div class="address-card">
+            <span class="address-label">BİZİ BURADA BULUN</span>
+            <p>Moda Cad. No: 24/A, Caferağa<br>Kadıköy, İstanbul</p>
+            <a href="https://maps.google.com/?q=Moda+Cad+Kadikoy+Istanbul" target="_blank" rel="noopener noreferrer">Yol tarifi al <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+        <form class="reservation-form reveal" id="reservation-form">
+          <div class="form-header"><span>MASA REZERVASYONU</span><span>WHATSAPP'TAN GÖNDER</span></div>
+          <label for="guest-name">Adınız</label>
+          <input id="guest-name" name="name" type="text" autocomplete="name" placeholder="Adınızı yazın" required>
+          <div class="form-row">
+            <div>
+              <label for="guests">Kişi sayısı</label>
+              <select id="guests" name="guests" required>
+                <option value="" disabled selected>Seçiniz</option>
+                <option value="1">1 kişi</option><option value="2">2 kişi</option><option value="3">3 kişi</option>
+                <option value="4">4 kişi</option><option value="5">5 kişi</option><option value="6">6 kişi</option>
+                <option value="7+">7 veya daha fazla</option>
+              </select>
+            </div>
+            <div><label for="reservation-date">Tarih</label><input id="reservation-date" name="date" type="date" required></div>
+          </div>
+          <label for="reservation-time">Saat</label>
+          <select id="reservation-time" name="time" required>
+            <option value="" disabled selected>Uygun bir saat seçin</option>
+            <option>09:00</option><option>10:00</option><option>11:00</option><option>12:00</option>
+            <option>13:00</option><option>14:00</option><option>15:00</option><option>16:00</option>
+            <option>17:00</option><option>18:00</option><option>19:00</option><option>20:00</option>
+          </select>
+          <button class="button button-dark form-submit" type="submit">WhatsApp'tan masa ayırt <span aria-hidden="true">↗</span></button>
+          <p class="form-footnote">Gönder düğmesi rezervasyon bilgilerinizi hazır WhatsApp mesajına dönüştürür.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-main">
+      <a class="brand footer-brand" href="#anasayfa"><span class="brand-symbol" aria-hidden="true">A</span><span class="brand-name">AROMA <small>ROASTERY &amp; CAFE</small></span></a>
+      <p>Yavaşla. Bir yudum al. Anın tadını çıkar.</p>
+      <a class="instagram-link" href="https://instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram'da AROMA'yı takip edin">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle class="ig-dot" cx="18" cy="6" r="1"></circle></svg>
+        Instagram
+      </a>
+    </div>
+    <div class="container footer-bottom"><span>© <span id="year"></span> AROMA ROASTERY &amp; CAFE</span><span>Sevgiyle hazırlandı, özenle servis edildi.</span></div>
+  </footer>
+</body>
+</html>
